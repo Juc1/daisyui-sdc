@@ -48,10 +48,10 @@ props:
         - responsive-md
         - responsive-lg
       meta:enum:
-        vertical: "Vertical (Divide stacked elements)"
-        horizontal: "Horizontal (Divide side-by-side elements)"
-        responsive-md: "Responsive (Vertical on mobile, horizontal on md+)"
-        responsive-lg: "Responsive (Vertical on mobile, horizontal on lg+)"
+        vertical: "Horizontal line (for vertically stacked items)"
+        horizontal: "Vertical line (for side-by-side items)"
+        responsive-md: "Responsive (Horizontal line on mobile, vertical line on md+)"
+        responsive-lg: "Responsive (Horizontal line on mobile, vertical line on lg+)"
       default: vertical
       examples:
         - vertical
